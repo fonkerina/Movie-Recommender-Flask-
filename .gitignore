@@ -1,1 +1,7 @@
 .venv/
+<<<<<<< HEAD
+data/
+=======
+data/Netflix_Dataset_Movie.csv
+data/Netflix_Dataset_Rating.csv
+>>>>>>> f51cb86 (Ratings feature added)
